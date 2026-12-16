@@ -134,5 +134,6 @@ for d in mine:
                 s=float(lg[A]-lg[B]); res.append(-s if flip else s)
             out["patch"].append({"id":d["id"],"kind":kind,"flip":flip,"act":sa,"ref":sr,"patched":res})
     print(d["id"],round(time.time()-t0),"s",flush=True)
+    out["done"]=out.get("done",0)+1
     out["ab_mass_mean"]=sum(MASS)/len(MASS); out["ab_mass_min"]=min(MASS); out["seconds"]=time.time()-t0
     json.dump(out,open(a.out,"w"))
