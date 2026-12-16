@@ -3,7 +3,7 @@
 <title>When One Says No | Shohini Rhea Sarkar</title>
 <meta name="description" content="I’m Shohini Rhea Sarkar. I study how AI agents influence each other, and what happens inside them when they change their minds.">
 <meta property="og:title" content="When One Says No"><meta property="og:description" content="Why does a group of AI agents ignore the one that speaks up? Research by Shohini Rhea Sarkar."><meta property="og:image" content="https://shohinirheasarkar.github.io/when-one-says-no/share.jpg"><meta name="theme-color" content="#8fb5b3">
-<link rel="icon" href="icon.svg"><link rel="preload" href="disp.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=5"></head>
+<link rel="icon" href="icon.svg"><link rel="preload" href="disp.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=7"></head>
 <body>
 <div id="sky" aria-hidden="true"></div><div id="dusk" aria-hidden="true"></div>
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -58,13 +58,23 @@
 
 <section class="step" data-b="12" id="loci" data-n="Causal Loci"><div><h2>An agent is more than its model</h2>
 <p>Real agents also have notes, memory, tools and teammates. So which part is really making the call?</p>
-<p>That’s the question behind Causal Loci, an AI Safety Camp project led by Aditya Adiga and advised by Matt Farr. I’ve applied to join it.</p></div></section>
+<p>That’s the question behind Causal Loci, an AI Safety Camp project I’m working on. Aditya Adiga leads it, and Matt Farr advises.</p></div></section>
 <section class="step" data-b="13"><div><h2>Add memory and tools</h2>
 <p>Here’s the trick for finding out which part matters. Change one thing, leave everything else alone, and ask again. If the answer moves, that part mattered.</p></div></section>
 <section class="step" data-b="14"><div><h2>Then add teammates</h2>
 <p>The project’s hunch is that the more you build around a model, the less the model itself is in charge. If that’s right, looking only inside the model won’t be enough to keep the whole thing safe.</p></div></section>
 
-<div class="solid night" id="locires"><div class="wrap" id="p2"></div></div>
+<div class="solid night" id="locires" data-n="Who decided?"><div class="wrap">
+<h2>So who actually made that decision?</h2>
+<p class="lede">Say an agent approves a chair that costs too much. Did the model think badly? Did its notes have the wrong limit? Did someone talk it into it? From the outside, all of those look the same.</p>
+<div class="panel" id="blame"><h3>Pick a culprit</h3><p>An agent with a $200 limit just said yes to a $500 chair.</p><div class="chain" id="chain" role="group" aria-label="Parts of the agent"></div><div class="verdict" id="verdict" aria-live="polite"></div><p class="cap">This one’s a made-up example. The measured results are further down.</p></div>
+<div class="two top"><div><h3>Why it matters</h3><p>If you blame the wrong part, you fix the wrong part. You could retrain a model for months when the real problem was one bad note.</p><p>Most work on understanding AI looks inside the model. That’s useful, and I love it. But an agent is the model plus everything around it, and a <button class="g" data-d="A causal locus is a spot in the system where changing something changes what happens in the end. “Loci” is just the plural.">causal locus</button> can be anywhere in there.</p></div>
+<div><h3>How you find the culprit</h3><ol class="how"><li>Let the agent do its job, and record every step.</li><li>Go back and change one part. Say, give it a different note.</li><li>Run everything after that point again.</li><li>Compare the endings. Do it many times, because AI answers vary on their own.</li></ol></div></div>
+<div class="two top"><div><h3>Zoom out, then zoom in</h3><p>First we treat each part as one block. Swap the whole memory, or the whole chain of reasoning, and see if the ending changes.</p><p>Then we open up the blocks that mattered. Which note was it? Which sentence of the reasoning? Sometimes one detail carries everything. Sometimes it’s spread across all of them.</p></div>
+<div><h3>Why it’s hard</h3><p><b>AI is noisy.</b> Run the same agent twice and you may get two answers. So you have to know how much it changes when you touch nothing.</p><p><b>Swaps have to be fair.</b> A big shove to one part and a small nudge to another can’t be compared.</p><p><b>Influence doesn’t add up.</b> Two parts can each be enough to change the answer, and changing both does no more than changing one.</p></div></div>
+<div class="two top"><div><h3>The big question</h3><p>We compare the same model in three setups: almost alone, with a few tools, and inside a bigger system with a router and other agents. Does the deciding move from the model to the things around it?</p><p>If it does, safety checks need to cover the whole system. If it doesn’t, that’s good news for anyone studying models on their own. Either answer is worth having.</p></div>
+<div><h3>Where I come in</h3><p>I want to start with agents where we already know the answer. If I plant the cause myself and the method can’t find it, we shouldn’t trust it on a real agent.</p><p>It’s also the other half of my thesis. There, the part doing the pushing is another agent.</p></div></div>
+<div id="p3"></div><div id="p2"></div></div></div>
 
 <div class="solid" id="next" data-n="What’s next"><div class="wrap">
 <h2>Where I want to take this</h2>
@@ -104,5 +114,5 @@
 </main>
 <dialog id="pop" aria-labelledby="pt"><form method="dialog"><button class="x" aria-label="Close">&times;</button></form><div id="pb"></div></dialog>
 <div id="walk" role="navigation" aria-label="Progress through the page"><div class="rail"><i id="fill"></i><span id="stops"></span><div id="who" aria-hidden="true"></div></div></div>
-<script src="app.js?v=5" defer></script>
+<script src="app.js?v=7" defer></script>
 </body></html>
