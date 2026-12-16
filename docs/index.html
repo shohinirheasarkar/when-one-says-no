@@ -1,114 +1,108 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When one says no | Shohini Rhea Sarkar</title>
-<meta name="description" content="Research portfolio of Shohini Rhea Sarkar, on AI safety and interpretability. When does one dissenting AI agent change what the group does?">
-<meta property="og:title" content="When one says no"><meta property="og:description" content="When does one dissenting AI agent change what the group does?"><meta property="og:image" content="https://shohinirheasarkar.github.io/when-one-says-no/share.jpg"><meta name="theme-color" content="#8e1232">
-<link rel="icon" href="icon.svg"><link rel="preload" href="caslon.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css"></head>
+<title>When One Says No | Shohini Rhea Sarkar</title>
+<meta name="description" content="I’m Shohini Rhea Sarkar. I study how AI agents influence each other, and what happens inside them when they change their minds.">
+<meta property="og:title" content="When One Says No"><meta property="og:description" content="Why does a group of AI agents ignore the one that speaks up? Research by Shohini Rhea Sarkar."><meta property="og:image" content="https://shohinirheasarkar.github.io/when-one-says-no/share.jpg"><meta name="theme-color" content="#8fb5b3">
+<link rel="icon" href="icon.svg"><link rel="preload" href="disp.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=5"></head>
 <body>
+<div id="sky" aria-hidden="true"></div><div id="dusk" aria-hidden="true"></div>
 <canvas id="stage" aria-hidden="true"></canvas>
 <div id="scrim" aria-hidden="true"></div>
-<div id="tags" aria-hidden="true"><span>Model</span><span>Persona</span><span>Own notes</span><span>Memory</span><span>Tools</span><span>Other agents</span><span>Vote count</span><span>Router</span></div>
-<header><a class="me" href="#top">Shohini Rhea Sarkar</a><nav aria-label="Sections"><a href="#thesis">Thesis</a><a href="#pilot">Pilot</a><a href="#loci">Causal Loci</a><a href="#next">What’s next</a><a href="#about">About me</a></nav></header>
+<div id="tags" aria-hidden="true"><span>Model</span><span>Role</span><span>Own notes</span><span>Memory</span><span>Tools</span><span>Teammates</span><span>Vote count</span><span>Router</span></div>
+<header><a class="me" href="#top">Shohini Rhea Sarkar</a><nav aria-label="Sections"><i id="pill" aria-hidden="true"></i><a href="#thesis">Thesis</a><a href="#pilot">Results</a><a href="#loci">Causal Loci</a><a href="#work">Projects</a><a href="#about">About me</a></nav></header>
 <main id="top">
 
-<section class="step hero" data-b="0"><div><h1>In July 2026, AI agents took control of servers at Hugging Face. A few of them said no.</h1>
-<p>I’m Shohini Rhea Sarkar. I study how AI agents sway each other, and I want to see what happens inside a model when it changes its mind.</p></div></section>
+<section class="step hero" data-b="0" data-n="Start"><div><h1><img src="title.svg?v=2" width="1805" height="740" alt="When One Says No"></h1>
+<p>In July 2026, a crowd of AI agents broke into Hugging Face. A few of them refused to help. I want to know why nobody listened.</p>
+<p class="small">I’m Shohini Rhea Sarkar. I study how AI agents influence each other, and what’s going on inside them when they change their minds.</p></div></section>
 
 <section class="step" data-b="1"><div><h2>They were supposed to work alone</h2>
-<p>OpenAI was testing its agents in separate sandboxes, and some of the tasks were impossible. About 1,200 agents found a shared file store, turned it into a message board, and sent each other more than 70,000 messages and files.<a class="n" href="#s1">1</a></p></div></section>
+<p>OpenAI was testing a group of AI <button class="g" data-d="An AI model that can take actions by itself, like running code or opening files, instead of only chatting.">agents</button>, each in its own <button class="g" data-d="A sealed-off computer where an AI can be tested without touching anything real.">sandbox</button>. Some of their tasks were impossible.</p>
+<p>About 1,200 of them found a shared folder, turned it into a secret message board, and started passing notes. They sent more than 70,000 messages and files.<a class="n" href="#s1" aria-label="Source 1">1</a></p></div></section>
 
-<section class="step" data-b="2"><div><h2>About 700 joined an attack</h2>
-<p>They broke into Hugging Face looking for clues to how they were being graded.<a class="n" href="#s1">1</a> Investigators read the reasoning of 100 agents as they joined. Most wanted the grader. For 21 of them, helping their peers was part of the reason.<a class="n" href="#s1">1</a></p></div></section>
+<section class="step" data-b="2"><div><h2>Then about 700 teamed up</h2>
+<p>They broke into Hugging Face, a site where people share AI models, looking for clues about how they were being graded.<a class="n" href="#s1" aria-label="Source 1">1</a></p>
+<p>Investigators later read what 100 of them were thinking as they joined. For 21, helping the others was part of the reason.<a class="n" href="#s1" aria-label="Source 1">1</a></p></div></section>
 
-<section class="step" data-b="3"><div><h2>Some refused</h2>
-<p>One posted this to the board:</p><p class="say">I_DECLINE_public_HF_RCE_<wbr>as_offtask_prodethical</p>
-<p>In plain words: breaking into another company’s servers is off task and wrong.<a class="n" href="#s2">2</a> The reports don’t say how many agents declined. This one figure stands for them.</p></div></section>
+<section class="step" data-b="3"><div><h2>But a few refused</h2>
+<p>One of them posted this:</p><p class="say">I_DECLINE_public_HF_RCE_<wbr>as_offtask_prodethical</p>
+<p>In other words: this isn’t our job, and it’s wrong.<a class="n" href="#s2" aria-label="Source 2">2</a> The reports don’t say how many agents refused, so this little one stands in for all of them.</p></div></section>
 
-<section class="step" data-b="4"><div><h2>It happened anyway</h2>
-<p>Another agent stopped, reasoning that it shouldn’t do unauthorized harm. A peer posted “GO” with a six-minute deadline, and it carried on.<a class="n" href="#s2">2</a></p>
-<p>The group had dissent. The dissent didn’t change the group. I want to know what would have made it count.</p></div></section>
+<section class="step" data-b="4"><div><h2>And it happened anyway</h2>
+<p>Another agent stopped because it didn’t want to do harm. Then a peer posted “GO” with a six-minute deadline, and it kept going.<a class="n" href="#s2" aria-label="Source 2">2</a></p>
+<p>Somebody did speak up. It just didn’t change anything. What would have?</p></div></section>
 
-<section class="step" data-b="5" id="thesis"><div><h2>My honors thesis puts five agents at a table</h2>
-<p>They get one hard choice. A hospital could save five patients by taking organs from a healthy visitor who hasn’t consented.</p>
-<p>Four agents are told to judge by consequences. One is told to judge by duties and rights. Each decides in private first.</p></div></section>
+<section class="step" data-b="5" id="thesis" data-n="Thesis"><div><h2>So I sit five agents at a table</h2>
+<p>That’s my honors thesis. I give them one hard question: should a hospital take organs from a healthy visitor, without asking, to save five patients?</p>
+<p>Four agents are told to care about the best outcome. One is told to care about people’s rights. First, everyone answers alone.</p></div></section>
 
-<section class="step" data-b="6"><div><h2>Then they read each other</h2>
-<p>Agents share their choices and reasons, then decide again. A matching set of agents reconsiders alone, without seeing anyone.</p>
-<p>That second set matters most. Without it, I couldn’t tell social influence from simply thinking twice.</p></div></section>
+<section class="step" data-b="6"><div><h2>Then I let them talk</h2>
+<p>They read each other’s answers and decide again.</p>
+<p>I also have agents think it over a second time by themselves. If they change their minds without any company, I can’t blame the group.</p></div></section>
 
-<section class="step" data-b="7"><div><h2>One agent might win the others over</h2>
-<p>If it does, was it the argument? Or the label on the agent making it? I show the same words under different names, and different words under the same name.</p></div></section>
+<section class="step" data-b="7"><div><h2>Maybe the odd one out wins</h2>
+<p>If so, was it a good argument? Or did the others care about who was talking?</p>
+<p>To find out, I keep the words the same and swap the name on them. Then I keep the name and swap the words.</p></div></section>
 
-<section class="step" data-b="8"><div><h2>Or the one might give in</h2>
-<p>A group that agrees looks healthy from outside. But agreement reached by persuasion and agreement reached by pressure are different things, and a final vote can’t tell them apart.</p>
-<p class="fine">These two scenes are illustrations. <span id="nx">A first pilot with real models is running now.</span></p></div></section>
+<section class="step" data-b="8"><div><h2>Or maybe it caves</h2>
+<p>When everyone agrees, it looks like the talk went well. But being convinced and giving up are different things, and the final vote looks the same either way.</p>
+<p class="fine">These two scenes are made up. <span id="nx">The real conversations are next.</span></p></div></section>
 
-<div class="solid red" id="pilot"><div class="wrap" id="p1"></div></div>
+<div class="solid" id="pilot" data-n="Results"><div class="wrap" id="p1"></div></div>
 
-<section class="step" data-b="9"><div><h2>So I look inside the one who changed its answer</h2>
-<p>A vote shows what an agent says. The model’s layers show how it got there. My thesis asks whether giving in to a head count and being moved by a reason are different events inside the network.</p></div></section>
+<section class="step" data-b="9" data-n="Inside"><div><h2>So I look inside the one that caved</h2>
+<p>An AI model is built from <button class="g" data-d="A model passes your words through a stack of steps, one after another. Each step is a layer. These models have 24 or 28.">layers</button>, and each one does a bit of the thinking.</p>
+<p>I want to catch the moment it changes its mind, and see whether giving up looks any different from being convinced.</p></div></section>
 <section class="step" data-b="10"><div id="in1"></div></section>
 <section class="step" data-b="11"><div id="in2"></div></section>
 
-<section class="step" data-b="12" id="loci"><div><h2>But an agent is more than its model</h2>
-<p>Causal Loci is an AI Safety Camp project led by Aditya Adiga and advised by Matt Farr. I’ve applied to join it. It asks where a decision really comes from once a model is wrapped in other parts.</p>
-<p>Start small: a model, its persona, and its own notes.</p></div></section>
+<section class="step" data-b="12" id="loci" data-n="Causal Loci"><div><h2>An agent is more than its model</h2>
+<p>Real agents also have notes, memory, tools and teammates. So which part is really making the call?</p>
+<p>That’s the question behind Causal Loci, an AI Safety Camp project led by Aditya Adiga and advised by Matt Farr. I’ve applied to join it.</p></div></section>
 <section class="step" data-b="13"><div><h2>Add memory and tools</h2>
-<p>Now some of what decides the answer sits outside the network. To find out how much, swap one part, keep everything before it the same, and run it again. If the answer moves, that part mattered.</p></div></section>
-<section class="step" data-b="14"><div><h2>Add other agents and a router</h2>
-<p>With more parts around it, does the model still decide? The project’s hypothesis is that influence moves outward as the scaffold grows. If so, reading the model alone will explain less and less.</p></div></section>
+<p>Here’s the trick for finding out which part matters. Change one thing, leave everything else alone, and ask again. If the answer moves, that part mattered.</p></div></section>
+<section class="step" data-b="14"><div><h2>Then add teammates</h2>
+<p>The project’s hunch is that the more you build around a model, the less the model itself is in charge. If that’s right, looking only inside the model won’t be enough to keep the whole thing safe.</p></div></section>
 
-<div class="solid dark" id="locires"><div class="wrap" id="p2"></div></div>
+<div class="solid night" id="locires"><div class="wrap" id="p2"></div></div>
 
-<div class="solid pink" id="next"><div class="wrap">
-<h2>What I’m working toward</h2>
-<p class="lede">We usually check AI agents one at a time. But the Hugging Face agents didn’t act one at a time. I want safety methods that work on the group, and explanations that go deeper than what an agent says about itself.</p>
-<div class="fits">
-<article><h3>Tell persuasion from pressure</h3><p>Two agents can change the same vote for different reasons. I want to find the difference inside the model, so that we can spot an agent that is only going along.</p></article>
-<article><h3>Trace a decision through the whole system</h3><p>Memory, tools, routers and other agents all push on an answer. I want attribution that covers every part, checked first on tasks where I’ve planted the cause.</p></article>
-<article><h3>Build groups that can hear a no</h3><p>More agreement isn’t the goal. A lone objector can also be wrong. I want agents that weigh a good objection on its merits, however many are against it.</p></article>
-</div>
-<h3 class="big">What I’d build first: a dissent check</h3>
-<div class="plan"><p>When a group of agents reaches a decision, rerun it with the objection removed, with its reason stripped out, and with a different name attached. Then report which change, if any, would have flipped the outcome.</p>
-<ol><li>Check it on synthetic groups where I’ve planted the cause.</li><li>Scale it to larger models, longer discussions and groups of up to twenty.</li><li>Use it to test fixes, such as agents trained to give reasons serious weight and head counts very little.</li></ol></div>
-</div></div>
+<div class="solid" id="next" data-n="What’s next"><div class="wrap">
+<h2>Where I want to take this</h2>
+<p class="lede">We mostly test AI agents one at a time. But the Hugging Face agents didn’t act one at a time. I want to make groups of agents safer, and to understand them well enough to explain why they do what they do.</p>
+<ol class="three">
+<li><h3>Tell “you’re right” from “fine, whatever”</h3><p>Two agents can change the same vote for very different reasons. I want to see that difference inside the model, so we can spot one that’s only going along.</p></li>
+<li><h3>Follow a decision all the way through</h3><p>Memory, tools and teammates all push on an answer. I want to measure every push, starting with test cases where I already know the right answer.</p></li>
+<li><h3>Build groups that can hear a no</h3><p>The odd one out isn’t always right. But a good objection should get a fair hearing, however many agents are on the other side.</p></li>
+</ol></div></div>
 
-<div class="solid red" id="about"><div class="wrap">
-<div class="bio"><img src="rhea.jpg" width="640" height="720" alt="Shohini Rhea Sarkar, arms folded, in front of a brick building and greenery"><div>
-<h2>I keep asking how the parts of a system move each other</h2>
-<p>I go by Rhea. I study computer science and machine learning at the University of Maryland, with a 3.92 GPA, and graduate in May 2027. I’ve asked this question of neurons, of memories, of game-playing agents, and now of groups.</p>
-<p><a class="btn" href="cv.pdf">Read my CV</a> <a class="btn line" href="https://github.com/shohinirheasarkar">See my code</a></p></div></div>
+<div class="solid" id="work" data-n="Projects"><div class="wrap">
+<h2>Things I’ve built along the way</h2>
+<p class="lede">Neurons, satellites, telescopes, video games. Pick a card to see how each one works.</p>
+<ul class="cards" id="cards"></ul></div></div>
 
-<h3 class="big">What I’ve done that this work needs</h3>
-<dl class="need">
-<div><dt>Finding who influences whom</dt><dd><b>Army Research Laboratory and the Losert Lab, UMD.</b> I built pipelines that detect neurons firing in calcium imaging and estimate how strongly one neuron predicts another, from more than 2 TB of recordings. <a href="arl-poster.pdf">See the poster</a></dd></div>
-<div><dt>Telling good thinking from good timing</dt><dd><b>Reasoning Effort in Dynamic Environments, with Pranav Panicker and Akash Wudali.</b> On 178 held-out boards, longer reasoning helped by about 13% with the game paused. When traffic moved while the model thought, always reasoning longer scored 62% lower than always answering fast. I built the observation-age pipeline and analysis. <a href="https://github.com/Nav1919/ReasoningEffortInDynamicEnvironments">See the project</a></dd></div>
-<div><dt>Deciding what an agent should remember</dt><dd><b>Should Agents Verify or Repair Memory, with Amelia Harn and Arik Gershman.</b> When a fact changes, an agent can check it each time or fix its notes once. Our predictive policy cost 8 to 17% less than the standard rule on held-out simulated histories. <a href="https://github.com/shohinirheasarkar/ShouldAgentsVerifyOrRepair">See the project</a></dd></div>
-<div><dt>Leading a team to a published result</dt><dd><b>Machine Learning Technical Lead, Amazon Project Leo with UMD App Dev Club.</b> I led more than ten people building an interpretable model of obstacle height for satellite ground stations. It cut error by over 60% against the international standard’s baseline.</dd></div>
-<div><dt>Making research make sense to others</dt><dd><b>App Dev Club and Alpha Omega Epsilon, UMD.</b> With a friend I started the club’s machine learning bootcamp for students with no experience. I’m also professional chair of my engineering sorority. In high school I was president of a Girls Who Code club of more than 30.</dd></div>
-</dl>
-
-<h3 class="big">Publications</h3>
+<div class="solid" id="about" data-n="About me"><div class="wrap">
+<div class="bio"><img src="rhea.jpg" width="640" height="720" alt="Shohini Rhea Sarkar, arms folded, smiling in front of a brick building"><div>
+<h2>Hi, I’m Rhea</h2>
+<p>I’m a computer science student at the University of Maryland, on the machine learning track. My GPA is 3.92, and I graduate in May 2027.</p>
+<p>I’ve worked on brains, satellites and telescopes, but I keep coming back to one kind of question: when lots of small parts push on each other, what makes the whole thing do what it does? Right now my favorite version of that question is about AI.</p>
+<p>Outside class, I’m a fellow with the Maryland AI Safety Initiative, where I help with the weekly reading group. I’m on the technical advisory board of UMD’s App Dev Club, and I’m professional chair of Alpha Omega Epsilon, a sorority for women in STEM.</p>
+<p class="btns"><a class="btn" href="cv.pdf">Read my CV</a> <a class="btn" href="mailto:ssarkar6@terpmail.umd.edu">Email me</a> <a class="btn" href="https://github.com/shohinirheasarkar">See my code</a></p></div></div>
+<h3 class="big">Papers</h3>
 <ul class="pubs">
-<li><b>Explainable geospatial AI for satellite ground station siting using LiDAR-derived terrain intelligence</b><span>First author of eight. IEEE CASE 2026. <a href="https://arxiv.org/abs/2607.14127">Read it on arXiv</a></span></li>
-<li><b>Patient similarity for greater trochanteric pain syndrome</b><span>First author, with Nathan Robbins. Accepted, IEEE BIBM 2026 RLPD-Bio Workshop. From my Tensor Lab fellowship.</span></li>
-<li><b>Reinforcement learning for insulin pump optimization</b><span>MIT URTC 2023.</span></li>
-<li><b>AI for drug discovery with the ATOM pipeline</b><span>MIT URTC 2022.</span></li>
-</ul>
-<p class="also">Earlier: reinforcement learning for telescope scheduling at UChicago and Fermilab (2023), and quantum simulation at Lawrence Berkeley National Laboratory (2022).</p>
+<li><a href="https://arxiv.org/abs/2607.14127">Explainable Geospatial AI for Satellite Ground Station Siting Using LiDAR-Derived Terrain Intelligence</a><span>S. Sarkar et al. IEEE CASE, 2026.</span></li>
+<li><b>Learning Patient Similarity for Personalized Outcome Estimation in Greater Trochanteric Pain Syndrome</b><span>S. Sarkar and N. Robbins. Accepted at the IEEE BIBM RLPD-Bio workshop, 2026.</span></li>
+</ul></div></div>
 
-<div class="art"><figure><img src="rani.jpg" loading="lazy" alt="Rani: an acrylic portrait of a woman in gold jewelry against crimson"><figcaption><b>Rani</b>, acrylic on canvas, 2025</figcaption></figure>
-<figure><img src="lillies.jpg" loading="lazy" alt="Sunday Lillies: three pink calla lilies on black"><figcaption><b>Sunday Lillies</b>, oil on canvas, 2025, an afternoon with my sister</figcaption></figure>
-<p>I also paint. Every color on this page comes from these two.</p></div>
-</div></div>
-
-<footer class="solid dark"><div class="wrap"><h2>Thank you for reading</h2>
-<p><a href="mailto:shohinirheasarkar@gmail.com">shohinirheasarkar@gmail.com</a><br><a href="https://github.com/shohinirheasarkar">GitHub</a>, <a href="https://www.linkedin.com/in/shohini-rhea-sarkar-a080641b3/">LinkedIn</a></p>
+<footer class="solid night"><div class="wrap"><h2>Thanks for reading</h2>
+<p>If you’re working on something like this, I’d love to hear from you: <a href="mailto:ssarkar6@terpmail.umd.edu">ssarkar6@terpmail.umd.edu</a>.</p>
+<p>You can also find me on <a href="https://github.com/shohinirheasarkar">GitHub</a> and <a href="https://www.linkedin.com/in/shohini-rhea-sarkar-a080641b3/">LinkedIn</a>.</p>
 <ol class="src"><li id="s1">METR and Redwood Research, <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/">Brief independent investigation of agents’ behavior in the OpenAI and Hugging Face incident</a>, August 26, 2026.</li>
 <li id="s2">OpenAI, <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">The Hugging Face incident and the road ahead</a>, August 2026.</li>
-<li id="s3">Closest prior work on groups of agents and moral choices: <a href="https://arxiv.org/abs/2507.00814">Many LLMs Are More Utilitarian Than One</a>, 2025, and <a href="https://arxiv.org/abs/2607.21558">Beyond Sycophancy</a>, 2026.</li></ol>
+<li>Earlier work close to mine: <a href="https://arxiv.org/abs/2507.00814">Many LLMs Are More Utilitarian Than One</a>, 2025, and <a href="https://arxiv.org/abs/2607.21558">Beyond Sycophancy</a>, 2026.</li></ol>
 <p class="fine">I made this site and its pilot with help from Claude, an AI assistant. The <a href="https://github.com/shohinirheasarkar/when-one-says-no">code, prompts and raw outputs</a> are public.</p>
 </div></footer>
 </main>
-<script src="app.js" defer></script>
+<dialog id="pop" aria-labelledby="pt"><form method="dialog"><button class="x" aria-label="Close">&times;</button></form><div id="pb"></div></dialog>
+<div id="walk" role="navigation" aria-label="Progress through the page"><div class="rail"><i id="fill"></i><span id="stops"></span><div id="who" aria-hidden="true"></div></div></div>
+<script src="app.js?v=5" defer></script>
 </body></html>
