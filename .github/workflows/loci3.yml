@@ -1,0 +1,41 @@
+name: causal loci follow-up
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        model: ["Qwen/Qwen3-1.7B", "Qwen/Qwen2.5-3B-Instruct", "Qwen/Qwen2.5-1.5B-Instruct", "HuggingFaceTB/SmolLM2-1.7B-Instruct"]
+        shard: [0, 1, 2, 3]
+        shards: [4]
+        include:
+          - {model: "Qwen/Qwen2.5-1.5B-Instruct", budget: 1}
+          - {model: "HuggingFaceTB/SmolLM2-1.7B-Instruct", budget: 1}
+          - {model: "Qwen/Qwen3-1.7B", budget: 2700}
+          - {model: "Qwen/Qwen2.5-3B-Instruct", budget: 2700}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q "transformers>=4.56,<5" accelerate numpy
+      - run: |
+          mkdir -p out; n=$(echo "${{ matrix.model }}" | tr '/' '_')
+          cd pilot && python loci3.py --model "${{ matrix.model }}" --shard ${{ matrix.shard }} --shards ${{ matrix.shards }} --budget ${{ matrix.budget }} --out ../out/$n-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "r-${{ strategy.job-index }}", path: out}
+  save:
+    needs: run
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: got, merge-multiple: true}
+      - run: |
+          mkdir -p results/loci3; cp got/*.json results/loci3/
+          git config user.name "Shohini Rhea Sarkar"; git config user.email "ssarkar6@terpmail.umd.edu"
+          git add results; git commit -m "Save causal loci follow-up outputs"; git pull --rebase; git push
