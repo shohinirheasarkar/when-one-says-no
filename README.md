@@ -14,4 +14,4 @@ When one AI agent in a group refuses, what makes the others listen? The page tel
 | `pilot/loci3.py`, `analyze_loci3.py` | Follow-up with its prediction written first: the same questions answered quickly and with reasoning, and short empty "reasons" |
 | `results/` | Raw outputs for each run |
 
-These tests use small open models on CPU. The first two are exploratory. `loci3.py` states its main prediction in the file, which was committed before the run. They are side tests for this page, not results of the Causal Loci project.
+These tests use small open models on CPU. The first two are exploratory. `loci3.py` states its main prediction in the file, which was committed before the run. They are side tests for this page.
