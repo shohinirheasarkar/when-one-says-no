@@ -3,7 +3,7 @@
 <title>When One Says No | Shohini Rhea Sarkar</title>
 <meta name="description" content="I’m Shohini Rhea Sarkar. I study how AI agents influence each other, and what happens inside them when they change their minds.">
 <meta property="og:title" content="When One Says No"><meta property="og:description" content="Why does a group of AI agents ignore the one that speaks up? Research by Shohini Rhea Sarkar."><meta property="og:image" content="https://shohinirheasarkar.github.io/when-one-says-no/share.jpg"><meta name="theme-color" content="#8fb5b3">
-<link rel="icon" href="icon.svg"><link rel="preload" href="disp.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=7"></head>
+<link rel="icon" href="icon.svg"><link rel="preload" href="disp.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css?v=8"></head>
 <body>
 <div id="sky" aria-hidden="true"></div><div id="dusk" aria-hidden="true"></div>
 <canvas id="stage" aria-hidden="true"></canvas>
@@ -62,7 +62,7 @@
 <section class="step" data-b="13"><div><h2>Add memory and tools</h2>
 <p>Here’s the trick for finding out which part matters. Change one thing, leave everything else alone, and ask again. If the answer moves, that part mattered.</p></div></section>
 <section class="step" data-b="14"><div><h2>Then add teammates</h2>
-<p>The project’s hunch is that the more you build around a model, the less the model itself is in charge. If that’s right, looking only inside the model won’t be enough to keep the whole thing safe.</p></div></section>
+<p>As you build more around a model, is the model still in charge? Maybe the deciding shifts to the parts around it. Maybe it doesn’t. We aren’t assuming an answer. The point is to measure it.</p></div></section>
 
 <div class="solid night" id="locires" data-n="Who decided?"><div class="wrap">
 <h2>So who actually made that decision?</h2>
@@ -80,7 +80,7 @@
 <h2>Where I want to take this</h2>
 <p class="lede">We mostly test AI agents one at a time. But the Hugging Face agents didn’t act one at a time. I want to make groups of agents safer, and to understand them well enough to explain why they do what they do.</p>
 <ol class="three">
-<li><h3>Tell “you’re right” from “fine, whatever”</h3><p>Two agents can change the same vote for very different reasons. I want to see that difference inside the model, so we can spot one that’s only going along.</p></li>
+<li><h3>Tell “you’re right” from “fine, whatever”</h3><p>Two agents can change the same vote for very different reasons. In my tests, “I thought about this” worked as well as a real reason, so the words alone won’t tell us. I want to find the difference inside the model.</p></li>
 <li><h3>Follow a decision all the way through</h3><p>Memory, tools and teammates all push on an answer. I want to measure every push, starting with test cases where I already know the right answer.</p></li>
 <li><h3>Build groups that can hear a no</h3><p>The odd one out isn’t always right. But a good objection should get a fair hearing, however many agents are on the other side.</p></li>
 </ol></div></div>
@@ -114,5 +114,5 @@
 </main>
 <dialog id="pop" aria-labelledby="pt"><form method="dialog"><button class="x" aria-label="Close">&times;</button></form><div id="pb"></div></dialog>
 <div id="walk" role="navigation" aria-label="Progress through the page"><div class="rail"><i id="fill"></i><span id="stops"></span><div id="who" aria-hidden="true"></div></div></div>
-<script src="app.js?v=7" defer></script>
+<script src="app.js?v=8" defer></script>
 </body></html>
