@@ -69,3 +69,5 @@ footer h2{margin-bottom:8px}.src{font-size:18px;margin-top:44px;padding-left:1.3
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .red{--bgc:#8e1232}.dark{--bgc:#120a0d}.ag .b{fill:var(--gold)}.ag.no .b{fill:#ffc6d7}.ag.no .sp,.ag.yes .bl{display:none}.ag small{font-size:15px;opacity:.85}.stagebox h3{font-size:34px}
+.crowd28{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px 8px}.crowd28 .ag svg{width:100%;max-width:72px;margin:0 auto}.ag.win .b{fill:#b9dc83!important}
+@media(max-width:900px){.crowd28 .ag{display:block}.crowd28 .ag svg{width:100%}}
